@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 20px;
+}
+
+#gameBoard {
+    width: 300px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
+}
+
+.card {
+    width: 70px;
+    height: 70px;
+    background: #4c6ef5;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.card.hidden {
+    background: #adb5bd;
+    color: transparent;
+}
